@@ -28,7 +28,7 @@
 </details>
 
 <details>
-<summary>混居的事实与其他民族的区别：犹太、哥萨克、吉普赛</summary>
+<summary>混居的事实与其他族群的区别：犹太、哥萨克、吉普赛</summary>
 
 - 文字：待补充
 - 图片：直接拖拽/粘贴到此处
@@ -37,7 +37,7 @@
 </details>
 
 <details>
-<summary>作为缺乏“本土”根系的前流浪移居民族</summary>
+<summary>同爪哇、巫族、非洲部落、波斯尼亚人、巴基斯坦人：类比的合理性</summary>
 
 - 文字：待补充
 - 图片：直接拖拽/粘贴到此处
@@ -46,7 +46,7 @@
 </details>
 
 <details>
-<summary>撒拉东乡与法权：他们在做什么</summary>
+<summary>作为缺乏“本土”根系的前流浪移居族群</summary>
 
 - 文字：待补充
 - 图片：直接拖拽/粘贴到此处
