@@ -1,4 +1,4 @@
-# 11. Logo和现代抽象符号
+# 11. Logo和现代抽象符号和宣传机器
 
 <details>
 <summary>表情包</summary>
